@@ -105,6 +105,7 @@
 
 *   \[\[Public API|Public-API]]
 *   \[\[Dawarich]]
+*   \[\[Footprint]]
 
 ## AI / MCP
 
